@@ -1,6 +1,10 @@
 # 使用Markdown创建的标题
 ## 试试标题2
 ### 标题3
+> 双引号
+
+下划线
+***
 
 [QGame](http://isqgame.com)
 
@@ -10,7 +14,7 @@
 
 _斜体_
 
-`尖括号`
+`function (){alert("xxxxxxx")}`
 
 * 列表
 * 列表
